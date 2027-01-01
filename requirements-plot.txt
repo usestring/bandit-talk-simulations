@@ -1,2 +1,2 @@
 matplotlib==3.10.8
-pillow==12.1.0
+pillow==13.0.0

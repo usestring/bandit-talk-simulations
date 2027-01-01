@@ -32,7 +32,7 @@ python3 many_sites.py --domains 100 --requests 3000 --seeds 2
 
 ## Charts and animations
 
-Install the optional plotting dependencies in a virtual environment:
+Install the optional plotting dependencies in a virtual environment (they need Python 3.11 or later):
 
 ```bash
 python3 -m venv .venv
